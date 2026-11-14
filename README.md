@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Saim Qazi
 
-## 🤖 AI Engineer | Generative AI | LLMs | RAG | LLM Fine-Tuning
+## 🤖 AI Engineer
 
 I'm an **AI Engineer** focused on building practical applications with **Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), LLM fine-tuning, and AI-powered backend systems**.
 
